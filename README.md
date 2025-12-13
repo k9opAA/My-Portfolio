@@ -2,6 +2,12 @@
 
 A modern, premium, and fully responsive portfolio website built with React.js for showcasing creative graphic design work.
 
+## 🌐 Live Preview
+
+🚀 **View Live Website:**  
+👉 https://k9opaa.github.io/My-Portfolio/
+
+---
 ![Portfolio Preview](https://img.shields.io/badge/Status-Ready-success)
 ![React](https://img.shields.io/badge/React-19.2.1-blue)
 ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-Animated-purple)
