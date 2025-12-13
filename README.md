@@ -4,8 +4,8 @@ A modern, premium, and fully responsive portfolio website built with React.js fo
 
 ## 🌐 Live Preview
 
-🚀 **View Live Website:**  
-👉 https://k9opaa.github.io/My-Portfolio/
+[🚀 **Live Demo**](https://k9opaa.github.io/My-Portfolio/)
+
 
 ---
 ![Portfolio Preview](https://img.shields.io/badge/Status-Ready-success)
